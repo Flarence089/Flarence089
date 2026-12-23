@@ -1,3 +1,8 @@
-# Midnight Editorial artwork
+# Midnight Editorial v2.1 artwork
+Original profile cards with unchanged midnight-blue, graphite, silver and muted violet palette.
+- Owlyou preview: public product website https://owlyou.vercel.app/.
+- Promise preview: public demo only https://mtc-2026.vercel.app/dashboard?mode=demo (not work data).
+- Clothing Store: public deployed catalogue https://belarussian-resale.vercel.app/ (demo product data).
+- C++ Coursework: original illustration for a public academic repository.
 
-Original profile assets. The Owlyou preview is captured from the public product website; the Promise preview is captured from its public demo mode only. Clothing Store and C++ Coursework use original illustrations. Relative image links keep the profile self-contained. Public statistics are regenerated exclusively from public GitHub REST endpoints.
+The animated border is local to the GIF. The focus strip is editorial information, not an achievement counter. The separate activity cards are regenerated weekly using only the public GitHub events endpoint. An empty public feed does not assert zero contributions.

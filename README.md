@@ -4,35 +4,37 @@
     <img src="./assets/editorial/hero-mobile.gif" width="100%" alt="Flarence089, Valentin Makovsky, Software Developer and Computer Engineering Student at Polotsk State University. Midnight Editorial animated silver foil portrait card.">
   </picture>
   <picture>
-    <source media="(min-width: 700px)" srcset="./assets/editorial/stats-desktop.svg">
-    <img src="./assets/editorial/stats-mobile.svg" width="100%" alt="Public repositories, followers and four selected projects. Public GitHub statistics.">
+    <source media="(min-width: 700px)" srcset="./assets/editorial/focus-desktop.png">
+    <img src="./assets/editorial/focus-mobile.png" width="100%" alt="Current project: Owlyou. Primary stack: TypeScript and React. Direction: full-stack Node.js.">
   </picture>
 </div>
 
-I build web and mobile products while studying computer engineering. My current focus is on thoughtful interfaces, reliable software and full-stack TypeScript.
+I develop web and mobile applications, with an emphasis on product design and dependable full-stack software.
 
 ## 02 · Selected Projects
 
 <a href="https://owlyou.vercel.app">
   <picture>
     <source media="(min-width: 700px)" srcset="./assets/editorial/owlyou-desktop.jpg">
-    <img src="./assets/editorial/owlyou-mobile.jpg" width="100%" alt="Owlyou. AI-powered baby monitoring system in development. Product website and mobile experience, Next.js, TypeScript and React Native. Real public website screenshot. Visit product website.">
+    <img src="./assets/editorial/owlyou-mobile.jpg" width="100%" alt="Owlyou. AI-powered baby monitoring system in development. My contribution: the product website and mobile app UI. Next.js, TypeScript and React Native. Real public website screenshot. Visit product website.">
   </picture>
 </a>
 
 <a href="https://mtc-2026.vercel.app/dashboard?mode=demo">
   <picture>
     <source media="(min-width: 700px)" srcset="./assets/editorial/promise-desktop.jpg">
-    <img src="./assets/editorial/promise-mobile.jpg" width="100%" alt="Promise. MTS Hackathon 2026. Web interface prototype for AI-assisted agreements and follow-up tasks. Actual public demonstration screenshot. Open the public demo.">
+    <img src="./assets/editorial/promise-mobile.jpg" width="100%" alt="Promise. MTS Hackathon 2026. My contribution: built the web interface for the hackathon prototype, with AI-assisted agreements and follow-up tasks. Actual public demonstration screenshot. Open the public demo.">
   </picture>
 </a>
 
-<a href="https://github.com/Flarence089/web-clothes-store.bel">
+<a href="https://belarussian-resale.vercel.app/">
   <picture>
-    <source media="(min-width: 700px)" srcset="./assets/editorial/clothing-desktop.png">
-    <img src="./assets/editorial/clothing-mobile.png" width="100%" alt="Clothing Store. React and TypeScript storefront with product filtering, cart and favorites. View public repository.">
+    <source media="(min-width: 700px)" srcset="./assets/editorial/clothing-desktop.jpg">
+    <img src="./assets/editorial/clothing-mobile.jpg" width="100%" alt="Clothing Store. React and TypeScript storefront with product filtering, cart and favorites. Screenshot of the public app. Open live store.">
   </picture>
 </a>
+
+[Clothing Store source repository ↗](https://github.com/Flarence089/web-clothes-store.bel)
 
 <a href="https://github.com/Flarence089/kursach">
   <picture>
@@ -45,7 +47,7 @@ I build web and mobile products while studying computer engineering. My current 
 
 <picture>
   <source media="(min-width: 700px)" srcset="./assets/editorial/stack-desktop.png">
-  <img src="./assets/editorial/stack-mobile.png" width="100%" alt="Languages: JavaScript, TypeScript. Interfaces: React, React Native. Backend: Node.js, Fastify, Express. Data and tools: PostgreSQL, Git.">
+  <img src="./assets/editorial/stack-mobile.png" width="100%" alt="Languages: JavaScript, TypeScript. Frontend: React, React Native. Backend: Node.js, Fastify, Express, PostgreSQL. Tools: Git.">
 </picture>
 
 ## 04 · Current Focus
@@ -64,6 +66,4 @@ I build web and mobile products while studying computer engineering. My current 
 
 ## 06 · Contacts
 
-[GitHub · @Flarence089](https://github.com/Flarence089)
-
-<sub>Computer Engineering · Polotsk State University</sub>
+[LinkedIn ↗](https://www.linkedin.com/in/valentin-makovsky-86537a444/) · [Email](mailto:megavalentin09091972@gmail.com)
